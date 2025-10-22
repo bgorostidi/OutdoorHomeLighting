@@ -1,0 +1,18 @@
+menu "OutdoorHomeLighting Configuration"
+
+    config OHL_TIMEOUT_PUSHBUTTON
+        int 
+        default 30
+        prompt "Timeout in minutes for push button remote control type."
+        help
+            Timeout in minutes for push button remote control type.
+            After this timeout, the outdoor lighting will be turned off automatically.
+ 
+    config OHL_TIMEOUT_MOTIONSENSOR
+        int 
+        default 3
+        prompt "Timeout in minutes for motion sensor remote control type."
+        help
+            Timeout in minutes for motion sensor remote control type.
+            After this timeout, the outdoor lighting will be turned off automatically.
+endmenu
